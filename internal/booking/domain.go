@@ -1,9 +1,15 @@
 package booking
 
+import "errors"
+
+var (
+	ErrSeatAlreadyBooked = errors.New("seat is already taken")
+)
+
 // Booking represents a confirmed seat reservation.
 type Booking struct {
 	ID      string
-	MathcID string
+	MatchID string
 	SeatID  string
 	UserID  string
 	Status  string
